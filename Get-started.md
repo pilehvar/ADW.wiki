@@ -55,17 +55,17 @@ So, all in one piece:
 	{
 		ADW pipeLine = new ADW();
 
-		//this has a problem , it should be 1.0
+		//the two lexical items to be compared
 		String text1 = "windmill";	
 		String text2 = "windmill.n.1";
 		
-		//0: text pair, 1:pos-tagged lemmas pair, 2: sense pair
+		//types of the two lexical items
 		LexicalItemType srcTextType = LexicalItemType.SURFACE;	
 		LexicalItemType trgTextType = LexicalItemType.WORD_SENSE;
 
-		//if disambiguation by pair-specific alignment is intended
+		//if lexical items has to be disambiguated
 		DisambiguationMethod disMethod = DisambiguationMethod.MIRROR;		
-		//measure for comparing resulting vectors
+		//measure for comparing semantic signatures
 		SimilarityMeasure measure = SimilarityMeasure.WEIGHTED_OVERLAP;	
 		
 		double score = pipeLine.getFastSimilarity(
