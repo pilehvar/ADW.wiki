@@ -56,7 +56,7 @@ So, all in one piece:
 		ADW pipeLine = new ADW();
 
 		//the two lexical items to be compared
-		String text1 = "windmill";	
+		String text1 = "a mill that is powered by the wind";	
 		String text2 = "windmill.n.1";
 		
 		//types of the two lexical items
