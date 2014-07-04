@@ -6,7 +6,7 @@ Align, Disambiguate and Walk, ADW for short, is a software library for computing
 
 The software is based on the following article:
 
-####### M. T. Pilehvar, D. Jurgens and R. Navigli. [Align, Disambiguate and Walk: A Unified Approach for Measuring Semantic Similarity](http://wwwusers.di.uniroma1.it/~navigli/pubs/ACL_2013_Pilehvar_Jurgens_Navigli.pdf). Proc. of the 51st Annual Meeting of the Association for Computational Linguistics (ACL 2013), Sofia, Bulgaria, August 4-9, 2013, pp. 1341-1351.
+###### M. T. Pilehvar, D. Jurgens and R. Navigli. [Align, Disambiguate and Walk: A Unified Approach for Measuring Semantic Similarity](http://wwwusers.di.uniroma1.it/~navigli/pubs/ACL_2013_Pilehvar_Jurgens_Navigli.pdf). Proc. of the 51st Annual Meeting of the Association for Computational Linguistics (ACL 2013), Sofia, Bulgaria, August 4-9, 2013, pp. 1341-1351.
 
 ADW provides several advantages over existing semantic similarity measures:
 
