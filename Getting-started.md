@@ -1,3 +1,6 @@
+#### If you have not yet set up the resources, please go to the [setting up the resources](https://github.com/pilehvar/ADW/wiki/Setting-up-the-resources) page and follow the instructions.
+---
+
 Create a new instance of the ADW class:
 
 ```java
