@@ -26,7 +26,7 @@ and text2 is a word sense
 and that we would like the textual items (in text1) to be disambiguated by the alignment-based disambiguation:
 
 ```java
-		DisambiguationMethod disMethod = DisambiguationMethod.MIRROR;
+		DisambiguationMethod disMethod = DisambiguationMethod.ALIGNMENT_BASED;
 ```
 
 and use the Weighted Overlap measure for comparing semantic signatures:
@@ -64,7 +64,7 @@ So, all in one piece:
 		LexicalItemType trgTextType = LexicalItemType.WORD_SENSE;
 
 		//if lexical items has to be disambiguated
-		DisambiguationMethod disMethod = DisambiguationMethod.MIRROR;		
+		DisambiguationMethod disMethod = DisambiguationMethod.ALIGNMENT_BASED;		
 		//measure for comparing semantic signatures
 		SimilarityMeasure measure = SimilarityMeasure.WEIGHTED_OVERLAP;	
 		
