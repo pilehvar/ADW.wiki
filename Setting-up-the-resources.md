@@ -1,4 +1,4 @@
-Welcome to the ADW wiki!
+Easy! just need to download semantic signatures.
 
 1- Download the [Semantic signatures](http://151.100.179.51/adw/ppvs.30g.5k.tar.gz).
 
