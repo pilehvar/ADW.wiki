@@ -16,4 +16,4 @@ For example:
 wn30g.ppv.path=/home/username/resources/ppvs.30g.5k/
 ```
 
-4- Done! To get started, follow [these instructions](https://github.com/pilehvar/ADW/wiki/Get-started).
+4- Done! To get started, follow [these instructions](https://github.com/pilehvar/ADW/wiki/Getting-started).
