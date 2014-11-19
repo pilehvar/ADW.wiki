@@ -1,6 +1,6 @@
 Easy! just need to download semantic signatures.
 
-1- Download the [Semantic signatures](http://151.100.179.51/adw/ppvs.30g.5k.tar.gz) (for all the 118K  concepts in WordNet 3.0, each vector's dimension: 5,000, total size (compressed): ~ 1.4 GB).
+1- Download the [Semantic signatures](http://151.100.179.51/adw/ppvs.30g.5k.tar.gz) (for all the 118K  concepts in WordNet 3.0, each vector's dimension: 5,000, total size (compressed): ~ 1.9 GB).
 
 2- Extract the downloaded file in the directory of your choice.
 For example:
