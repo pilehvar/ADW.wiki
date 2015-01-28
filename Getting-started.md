@@ -17,13 +17,13 @@ String text2 = "windmill.n.1";
 where text1 is a lexical item of surface type:
 
 ```java
-LexicalItemType srcTextType = LexicalItemType.SURFACE;
+ItemType srcTextType = ItemType.SURFACE;
 ```
 
 and text2 is a word sense
 
 ```java
-LexicalItemType trgTextType = LexicalItemType.WORD_SENSE;
+ItemType trgTextType = ItemType.WORD_SENSE;
 ```
 
 and that we would like the textual items (in text1) to be disambiguated by the alignment-based disambiguation:
@@ -63,15 +63,15 @@ public static void main(String args[])
 	String text2 = "windmill.n.1";
 		
 	//types of the two lexical items
-	LexicalItemType srcTextType = LexicalItemType.SURFACE;	
-	LexicalItemType trgTextType = LexicalItemType.WORD_SENSE;
+	ItemType srcTextType = ItemType.SURFACE;	
+	ItemType trgTextType = ItemType.WORD_SENSE;
 
 	//if lexical items has to be disambiguated
 	DisambiguationMethod disMethod = DisambiguationMethod.ALIGNMENT_BASED;		
 	//measure for comparing semantic signatures
 	SimilarityMeasure measure = SimilarityMeasure.WEIGHTED_OVERLAP;	
 		
-	double score = pipeLine.getFastSimilarity(
+	double score = pipeLine.getPairSimilarity(
 		text1, text2,
 		disMethod, 
 		measure,
